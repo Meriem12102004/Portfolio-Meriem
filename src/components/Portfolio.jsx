@@ -46,7 +46,7 @@ const Portfolio = () => {
       "Conception de pages web statiques en utilisant HTML5 et CSS3, avec mise en page moderne, responsive design et bonnes pratiques d’accessibilité.",
     tech: ["HTML", "CSS", "Responsive Design"],
     github: "https://github.com/Meriem12102004/CAW-lab1",
-    demo: "https://curious-platypus-ff8bf5.netlify.app/",
+    demo: "https://lab7-abdelouahab-mansar-g1-ddbo-b64bz7zyr.vercel.app/",
     color: "from-cyan-500 to-blue-500"
   },
   {
@@ -86,7 +86,7 @@ const Portfolio = () => {
       "Développement de composants React réutilisables en utilisant JSX, props et state pour créer des interfaces dynamiques.",
     tech: ["React", "JSX", "Components"],
     github: "https://github.com/Meriem12102004/lab5-react",
-    demo: "https://gentle-arithmetic-aebe90.netlify.app/",
+    demo: "https://lab5-react-hazel.vercel.app/",
     color: "from-yellow-500 to-amber-500"
   },
   {
@@ -96,7 +96,7 @@ const Portfolio = () => {
       "Création d’un projet React avec Vite, configuration rapide de l’environnement de développement et utilisation du hot reload.",
     tech: ["Vite", "React", "Build Tools"],
     github: "https://github.com/Meriem12102004/lab6-myfirstvite.git",
-    demo: "https://glittering-kleicha-b87fb0.netlify.app/",
+    demo: "https://caw-lab1-vl9n.vercel.app/",
     color: "from-blue-500 to-indigo-500"
   },
   {
@@ -106,7 +106,7 @@ const Portfolio = () => {
       "Développement d’une application Kanban permettant la gestion de tâches, l’organisation des colonnes et l’interaction utilisateur.",
     tech: ["React", "Drag & Drop"],
     github: "https://github.com/Meriem12102004/lab7-Abdelouahab_Mansar_G1.git",
-    demo: "https://clinquant-pothos-79bdb7.netlify.app/",
+    demo: "https://lab7-abdelouahab-mansar-g1-ftk49ndro-meriem12102004s-projects.vercel.app/",
     color: "from-violet-500 to-purple-500"
   }
 ];
@@ -424,7 +424,7 @@ const Portfolio = () => {
 
       {/* Footer */}
       <footer className="relative z-10 border-t border-white/10 py-8 text-center text-gray-400">
-        <p className="mb-2">© 2025 Meriem AB • Développé avec React + Vite</p>
+        <p className="mb-2">© 2025 Meriem Abdelouahab • Développé avec React + Vite</p>
         <p className="text-sm">M1 STIC - Web Application Design</p>
       </footer>
     </div>
