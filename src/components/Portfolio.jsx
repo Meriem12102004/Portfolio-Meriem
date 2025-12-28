@@ -357,7 +357,7 @@ const Portfolio = () => {
             {[
               { icon: <Mail className="w-8 h-8" />, title: "Email", value: "meriem.abdelouahab@univ-constantine2.dz", link: "mailto:meriem.abdelouahab@univ-constantine2.dz", color: "from-cyan-500 to-blue-500" },
               { icon: <Github className="w-8 h-8" />, title: "GitHub", value: "@Meriem12102004", link: "https://github.com/Meriem12102004", color: "from-purple-500 to-pink-500" },
-              { icon: <Linkedin className="w-8 h-8" />, title: "LinkedIn", value: "Votre Profil", link: "https://linkedin.com/in/votre-profil", color: "from-blue-500 to-cyan-500" }
+              { icon: <Linkedin className="w-8 h-8" />, title: "LinkedIn", value: "Meriem Abdelouahab", link: "https://www.linkedin.com/in/meriem-abdelouahab-5b1a123a1/", color: "from-blue-500 to-cyan-500" }
             ].map((contact) => (
               <a
                 key={contact.title}
